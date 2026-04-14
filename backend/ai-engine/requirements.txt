@@ -1,0 +1,2 @@
+# AI policy advisor (graph.py). Prefer google-genai; google-generativeai is deprecated.
+google-genai>=1.0.0

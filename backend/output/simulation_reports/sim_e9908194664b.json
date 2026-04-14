@@ -1,0 +1,211 @@
+{
+  "reportId": "sim_e9908194664b",
+  "policy": {
+    "education_boost": 5,
+    "employment_boost": 5,
+    "infra_boost": 5,
+    "health_boost": 5,
+    "income_boost": 10000,
+    "poverty_reduction": 3,
+    "school_increase": 17
+  },
+  "summary": {
+    "changes": 462,
+    "summaryCards": [
+      {
+        "label": "Decision Changes",
+        "value": 462
+      },
+      {
+        "label": "Avg Employment",
+        "value": 72.9
+      },
+      {
+        "label": "Avg Literacy",
+        "value": 79.38
+      },
+      {
+        "label": "Avg Income",
+        "value": 285917.07
+      },
+      {
+        "label": "Avg Poverty",
+        "value": 19.74
+      }
+    ],
+    "compareMetrics": [
+      {
+        "metric": "Employment Rate",
+        "baseline": 67.9,
+        "simulated": 72.9,
+        "delta": 5.0
+      },
+      {
+        "metric": "Literacy Rate",
+        "baseline": 74.38,
+        "simulated": 79.38,
+        "delta": 5.0
+      },
+      {
+        "metric": "Average Income",
+        "baseline": 275917.07,
+        "simulated": 285917.07,
+        "delta": 10000.0
+      },
+      {
+        "metric": "Poverty Rate",
+        "baseline": 22.74,
+        "simulated": 19.74,
+        "delta": -3.0
+      },
+      {
+        "metric": "Schools",
+        "baseline": 102.31,
+        "simulated": 119.31,
+        "delta": 17.0
+      }
+    ],
+    "agentImpacts": [
+      {
+        "cluster": 4,
+        "name": "Low Literacy Developer",
+        "score": 100,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 5,
+        "name": "Education-Driven Growth Agent",
+        "score": 100,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 7,
+        "name": "Underdeveloped Region Agent",
+        "score": 100,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 9,
+        "name": "Recovery & Support Agent",
+        "score": 96,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 1,
+        "name": "Urban Economy Optimizer",
+        "score": 95,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 0,
+        "name": "Balanced Growth Planner",
+        "score": 93,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 2,
+        "name": "Infrastructure Booster",
+        "score": 92,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 8,
+        "name": "Advanced Urban Planner",
+        "score": 91,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 3,
+        "name": "Crisis Management Agent",
+        "score": 88,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      },
+      {
+        "cluster": 6,
+        "name": "High Risk Stabilizer",
+        "score": 88,
+        "rating": "Very Positive",
+        "sentiment": "positive",
+        "positives": [
+          "Government school expansion improves education access in underserved areas.",
+          "Job readiness and local employment outcomes improve with stronger workforce programs."
+        ],
+        "negatives": [
+          "No major downside detected for this cluster at current policy levels."
+        ]
+      }
+    ]
+  }
+}

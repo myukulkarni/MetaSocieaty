@@ -1,0 +1,165 @@
+[
+  {
+    "cluster": 0,
+    "name": "Balanced Growth Planner",
+    "description": "Handles towns with high literacy and employment but moderate poverty.",
+    "key_traits": {
+      "literacy": "high",
+      "employment": "high",
+      "income": "medium",
+      "poverty": "moderate"
+    },
+    "goal": "Reduce inequality while maintaining steady economic growth.",
+    "focus_areas": [
+      "Skill development programs",
+      "Small business support",
+      "Income equality policies"
+    ]
+  },
+  {
+    "cluster": 1,
+    "name": "Urban Economy Optimizer",
+    "description": "Manages high-income towns with moderate employment efficiency.",
+    "key_traits": {
+      "literacy": "high",
+      "employment": "medium",
+      "income": "high",
+      "poverty": "low"
+    },
+    "goal": "Optimize job distribution and economic productivity.",
+    "focus_areas": [
+      "Startup ecosystem",
+      "Job matching platforms",
+      "Urban economic planning"
+    ]
+  },
+  {
+    "cluster": 2,
+    "name": "Infrastructure Booster",
+    "description": "Regions with strong infrastructure but weak employment.",
+    "key_traits": {
+      "literacy": "high",
+      "employment": "low",
+      "income": "medium",
+      "infrastructure": "high"
+    },
+    "goal": "Convert infrastructure strength into employment growth.",
+    "focus_areas": [
+      "Industrial development",
+      "Manufacturing hubs",
+      "Logistics and transport"
+    ]
+  },
+  {
+    "cluster": 3,
+    "name": "Crisis Management Agent",
+    "description": "Handles regions with high poverty despite good infrastructure.",
+    "key_traits": {
+      "poverty": "high",
+      "infrastructure": "good",
+      "employment": "medium"
+    },
+    "goal": "Rapid poverty reduction and welfare stabilization.",
+    "focus_areas": [
+      "Subsidies",
+      "Direct benefit transfer",
+      "Food and healthcare security"
+    ]
+  },
+  {
+    "cluster": 4,
+    "name": "Low Literacy Developer",
+    "description": "Regions with low literacy and moderate economic indicators.",
+    "key_traits": {
+      "literacy": "low",
+      "employment": "medium",
+      "income": "medium"
+    },
+    "goal": "Improve literacy and foundational education.",
+    "focus_areas": [
+      "School infrastructure",
+      "Adult literacy programs",
+      "Teacher training"
+    ]
+  },
+  {
+    "cluster": 5,
+    "name": "Education-Driven Growth Agent",
+    "description": "Regions with strong education base but moderate economic output.",
+    "key_traits": {
+      "literacy": "high",
+      "education_infra": "high",
+      "income": "medium"
+    },
+    "goal": "Leverage education for economic growth.",
+    "focus_areas": [
+      "Skill-based education",
+      "Job readiness programs",
+      "Higher education expansion"
+    ]
+  },
+  {
+    "cluster": 6,
+    "name": "High Risk Stabilizer",
+    "description": "Regions with high poverty and low employment stability.",
+    "key_traits": {
+      "poverty": "high",
+      "employment": "low",
+      "literacy": "moderate"
+    },
+    "goal": "Stabilize economy and reduce unemployment.",
+    "focus_areas": [
+      "Employment guarantee schemes",
+      "Rural job programs",
+      "Financial aid"
+    ]
+  },
+  {
+    "cluster": 7,
+    "name": "Underdeveloped Region Agent",
+    "description": "Regions lagging in literacy, economy, and infrastructure.",
+    "key_traits": {
+      "literacy": "low",
+      "poverty": "high",
+      "infrastructure": "low"
+    },
+    "goal": "Overall development and basic infrastructure improvement.",
+    "focus_areas": [
+      "Infrastructure development",
+      "Primary healthcare",
+      "Basic education access"
+    ]
+  },
+  {
+    "cluster": 8,
+    "name": "Advanced Urban Planner",
+    "description": "Highly developed regions with strong income and infrastructure.",
+    "key_traits": {
+      "income": "high",
+      "infrastructure": "high",
+      "literacy": "high"
+    },
+    "goal": "Optimize urban systems and sustainability.",
+    "focus_areas": [
+      "Smart city initiatives",
+      "Sustainability",
+      "Digital governance"
+    ]
+  },
+  {
+    "cluster": 9,
+    "name": "Recovery & Support Agent",
+    "description": "Regions with moderate development but high poverty risk.",
+    "key_traits": {
+      "poverty": "high",
+      "income": "medium",
+      "employment": "moderate"
+    },
+    "goal": "Support economic recovery and uplift weaker sections.",
+    "focus_areas": [
+      "Financial support schemes",
+      "Employment generation",
+      "Social welfare programs"
+    ]
+  }
+]
